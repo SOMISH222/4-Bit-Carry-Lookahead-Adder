@@ -1,0 +1,40 @@
+timestamp 1731837503
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+node "gnd" 82 97.5444 88 -29 ndif 300 130 0 0 0 0 0 0 0 0 0 0 0 0 276 146 0 0 0 0 0 0 0 0 0 0
+node "a_80_n29#" 68 8.016 80 -29 ndif 360 132 0 0 0 0 0 0 0 0 0 0 0 0 240 128 0 0 0 0 0 0 0 0 0 0
+node "a_72_n29#" 68 8.016 72 -29 ndif 360 132 0 0 0 0 0 0 0 0 0 0 0 0 240 128 0 0 0 0 0 0 0 0 0 0
+node "vdd" 128 23.0904 72 47 pdif 0 0 440 182 0 0 0 0 0 0 0 0 0 0 412 222 0 0 0 0 0 0 0 0 0 0
+node "nand3out" 210 124.426 65 -29 ndc 300 130 440 182 0 0 0 0 0 0 0 0 0 0 700 368 0 0 0 0 0 0 0 0 0 0
+node "nand3c" 531 212.986 85 102 pc 0 0 0 0 0 0 0 0 0 0 284 284 0 0 36 26 0 0 0 0 0 0 0 0 0 0
+node "nand3b" 531 212.986 77 102 pc 0 0 0 0 0 0 0 0 0 0 284 284 0 0 36 26 0 0 0 0 0 0 0 0 0 0
+node "nand3a" 531 212.986 69 102 pc 0 0 0 0 0 0 0 0 0 0 284 284 0 0 36 26 0 0 0 0 0 0 0 0 0 0
+node "w_59_41#" 1208 2089.15 59 41 nw 0 0 0 0 2080 184 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "w_59_41#" "nand3out" 96.3696
+cap "a_80_n29#" "gnd" 618.57
+cap "nand3out" "vdd" 1319.62
+cap "w_59_41#" "nand3b" 78.04
+cap "nand3b" "vdd" 63.459
+cap "nand3b" "nand3c" 243.866
+cap "w_59_41#" "vdd" 96.3696
+cap "nand3a" "nand3out" 63.459
+cap "a_72_n29#" "a_80_n29#" 618.57
+cap "nand3out" "a_72_n29#" 618.57
+cap "nand3a" "nand3b" 243.866
+cap "w_59_41#" "nand3c" 78.04
+cap "nand3c" "vdd" 63.459
+cap "w_59_41#" "nand3a" 78.04
+cap "nand3b" "nand3out" 63.459
+fet nfet 86 -29 87 -28 120 124 "Gnd!" "nand3c" 4 0 "a_80_n29#" 60 0 "gnd" 60 0
+fet nfet 78 -29 79 -28 120 124 "Gnd!" "nand3b" 4 0 "a_72_n29#" 60 0 "a_80_n29#" 60 0
+fet nfet 70 -29 71 -28 120 124 "Gnd!" "nand3a" 4 0 "nand3out" 60 0 "a_72_n29#" 60 0
+fet pfet 86 47 87 48 80 84 "w_59_41#" "nand3c" 4 0 "nand3out" 40 0 "vdd" 40 0
+fet pfet 78 47 79 48 80 84 "w_59_41#" "nand3b" 4 0 "vdd" 40 0 "nand3out" 40 0
+fet pfet 70 47 71 48 80 84 "w_59_41#" "nand3a" 4 0 "nand3out" 40 0 "vdd" 40 0
+subcap "nand3out" -21.6096
+subcap "nand3c" -83.85
+subcap "nand3b" -83.85
+subcap "nand3a" -83.85

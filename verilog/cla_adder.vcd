@@ -1,0 +1,133 @@
+$date
+	Tue Dec  3 12:16:05 2024
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module cla_adder_tb $end
+$var wire 4 ! sum [3:0] $end
+$var wire 1 " cout $end
+$var reg 4 # a [3:0] $end
+$var reg 4 $ b [3:0] $end
+$var reg 1 % clk $end
+$scope module uut $end
+$var wire 4 & a [3:0] $end
+$var wire 4 ' b [3:0] $end
+$var wire 1 % clk $end
+$var wire 4 ( g [3:0] $end
+$var wire 4 ) p [3:0] $end
+$var wire 4 * sum_wire [3:0] $end
+$var wire 5 + c [4:0] $end
+$var reg 4 , a_reg [3:0] $end
+$var reg 4 - b_reg [3:0] $end
+$var reg 1 " cout $end
+$var reg 4 . sum [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+bx .
+bx -
+bx ,
+bx0 +
+bx *
+bx )
+bx (
+b0 '
+b0 &
+0%
+b0 $
+b0 #
+x"
+bx !
+$end
+#50
+b0 +
+b0 *
+b0 (
+b0 )
+b0 -
+b0 ,
+1%
+#100
+0%
+b1 $
+b1 '
+b1 #
+b1 &
+#150
+b10 *
+b10 +
+b1 (
+0"
+b0 !
+b0 .
+b1 -
+b1 ,
+1%
+#200
+0%
+b1111 #
+b1111 &
+#250
+b11110 +
+b0 *
+b1110 )
+b1111 ,
+b10 !
+b10 .
+1%
+#300
+0%
+b101 $
+b101 '
+b1010 #
+b1010 &
+#350
+b0 +
+b1111 *
+b0 (
+b1111 )
+1"
+b0 !
+b0 .
+b101 -
+b1010 ,
+1%
+#400
+0%
+b1111 $
+b1111 '
+b0 #
+b0 &
+#450
+b1111 -
+b0 ,
+0"
+b1111 !
+b1111 .
+1%
+#500
+0%
+b1111 #
+b1111 &
+#550
+b11110 +
+b1110 *
+b1111 (
+b0 )
+b1111 ,
+1%
+#600
+0%
+#650
+1"
+b1110 !
+b1110 .
+1%
+#700
+0%

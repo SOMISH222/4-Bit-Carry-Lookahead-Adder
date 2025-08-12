@@ -1,0 +1,73 @@
+magic
+tech scmos
+timestamp 1731837503
+<< nwell >>
+rect 59 41 99 93
+<< ntransistor >>
+rect 70 -29 72 31
+rect 78 -29 80 31
+rect 86 -29 88 31
+<< ptransistor >>
+rect 70 47 72 87
+rect 78 47 80 87
+rect 86 47 88 87
+<< ndiffusion >>
+rect 69 -29 70 31
+rect 72 -29 73 31
+rect 77 -29 78 31
+rect 80 -29 81 31
+rect 85 -29 86 31
+rect 88 -29 89 31
+<< pdiffusion >>
+rect 69 47 70 87
+rect 72 47 73 87
+rect 77 47 78 87
+rect 80 47 81 87
+rect 85 47 86 87
+rect 88 47 89 87
+<< ndcontact >>
+rect 65 -29 69 31
+rect 73 -29 77 31
+rect 81 -29 85 31
+rect 89 -29 93 31
+<< pdcontact >>
+rect 65 47 69 87
+rect 73 47 77 87
+rect 81 47 85 87
+rect 89 47 93 87
+<< polysilicon >>
+rect 70 87 72 102
+rect 78 87 80 102
+rect 86 87 88 102
+rect 70 31 72 47
+rect 78 31 80 47
+rect 86 31 88 47
+rect 70 -32 72 -29
+rect 78 -32 80 -29
+rect 86 -32 88 -29
+<< polycontact >>
+rect 69 102 73 106
+rect 77 102 81 106
+rect 85 102 89 106
+<< metal1 >>
+rect 69 106 73 111
+rect 77 106 81 111
+rect 85 106 89 111
+rect 73 91 93 94
+rect 73 87 77 91
+rect 89 87 93 91
+rect 65 43 69 47
+rect 81 43 85 47
+rect 65 40 85 43
+rect 65 38 69 40
+rect 61 35 69 38
+rect 65 31 69 35
+rect 89 -38 93 -29
+<< labels >>
+rlabel metal1 69 108 73 111 5 nand3a
+rlabel metal1 77 108 81 111 5 nand3b
+rlabel metal1 85 108 89 111 5 nand3c
+rlabel metal1 81 91 85 94 1 vdd
+rlabel metal1 61 35 65 38 3 nand3out
+rlabel metal1 89 -38 93 -34 1 gnd
+<< end >>

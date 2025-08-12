@@ -1,0 +1,84 @@
+* SPICE3 file created from xor2_new.ext - technology: scmos
+
+.option scale=0.09u
+
+M1000 a_n11_n127# xor2b gnd Gnd nfet w=20 l=2
++  ad=120 pd=52 as=700 ps=340
+M1001 inv_in xor2a vdd w_n20_n189# pfet w=40 l=2
++  ad=400 pd=180 as=1240 ps=522
+M1002 gnd xor2a a_42_n176# Gnd nfet w=40 l=2
++  ad=0 pd=0 as=240 ps=92
+M1003 a_140_n173# inv_out vdd w_134_n186# pfet w=80 l=2
++  ad=480 pd=172 as=0 ps=0
+M1004 gnd inv_in inv_out Gnd nfet w=20 l=2
++  ad=0 pd=0 as=100 ps=50
+M1005 a_42_n176# xor2b inv_in Gnd nfet w=40 l=2
++  ad=0 pd=0 as=200 ps=90
+M1006 vdd xor2b inv_in w_n20_n189# pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1007 gnd a_n11_n127# xor2out Gnd nfet w=20 l=2
++  ad=0 pd=0 as=120 ps=52
+M1008 a_n11_n127# xor2a a_n11_n135# w_n17_n148# pfet w=80 l=2
++  ad=400 pd=170 as=480 ps=172
+M1009 gnd xor2a a_n11_n127# Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1010 xor2out a_n11_n127# a_140_n173# w_134_n186# pfet w=80 l=2
++  ad=400 pd=170 as=0 ps=0
+M1011 xor2out inv_out gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1012 a_n11_n135# xor2b vdd w_n17_n148# pfet w=80 l=2
++  ad=0 pd=0 as=0 ps=0
+M1013 vdd inv_in inv_out w_39_n217# pfet w=40 l=2
++  ad=0 pd=0 as=200 ps=90
+C0 w_39_n217# vdd 0.11fF
+C1 w_n17_n148# vdd 0.12fF
+C2 w_n20_n189# xor2b 0.08fF
+C3 a_n11_n127# xor2a 0.06fF
+C4 w_n20_n189# xor2a 0.08fF
+C5 w_134_n186# a_n11_n127# 0.08fF
+C6 vdd inv_out 0.57fF
+C7 inv_in a_42_n176# 0.41fF
+C8 xor2out a_140_n173# 0.82fF
+C9 gnd inv_out 0.21fF
+C10 gnd xor2out 0.48fF
+C11 w_39_n217# inv_out 0.06fF
+C12 w_134_n186# a_140_n173# 0.01fF
+C13 xor2a vdd 0.06fF
+C14 w_n20_n189# inv_in 0.15fF
+C15 a_n11_n127# a_n11_n135# 0.82fF
+C16 w_134_n186# vdd 0.11fF
+C17 w_n17_n148# xor2b 0.08fF
+C18 w_n17_n148# xor2a 0.08fF
+C19 vdd a_42_n176# 0.03fF
+C20 gnd a_42_n176# 0.41fF
+C21 vdd inv_in 1.04fF
+C22 gnd inv_in 0.24fF
+C23 a_n11_n135# vdd 0.82fF
+C24 w_134_n186# inv_out 0.08fF
+C25 w_134_n186# xor2out 0.10fF
+C26 xor2a xor2b 0.96fF
+C27 w_39_n217# inv_in 0.06fF
+C28 w_n20_n189# vdd 0.02fF
+C29 a_n11_n127# gnd 1.02fF
+C30 w_n17_n148# a_n11_n135# 0.01fF
+C31 w_n20_n189# gnd 0.24fF
+C32 w_n17_n148# a_n11_n127# 0.10fF
+C33 inv_in inv_out 0.05fF
+C34 vdd a_140_n173# 0.82fF
+C35 xor2b inv_in 0.12fF
+C36 a_n11_n127# inv_out 0.23fF
+C37 gnd vdd 0.28fF
+C38 xor2a inv_in 0.12fF
+C39 a_n11_n127# xor2out 0.06fF
+C40 inv_out Gnd 0.07fF
+C41 a_42_n176# Gnd 0.01fF
+C42 xor2out Gnd 0.09fF
+C43 inv_in Gnd 0.21fF
+C44 vdd Gnd 0.23fF
+C45 xor2b Gnd 0.46fF
+C46 gnd Gnd 0.39fF
+C47 xor2a Gnd 0.81fF
+C48 w_39_n217# Gnd 1.25fF
+C49 w_134_n186# Gnd 2.96fF
+C50 w_n20_n189# Gnd 1.67fF
+C51 w_n17_n148# Gnd 1.22fF

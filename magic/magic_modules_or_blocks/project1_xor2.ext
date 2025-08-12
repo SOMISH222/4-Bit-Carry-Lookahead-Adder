@@ -1,0 +1,76 @@
+timestamp 1731876440
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use project1_inverter project1_inverter_0 0 1 84 -1 0 -7
+use project1_nand2 project1_nand2_0 0 -1 62 1 0 -41
+use project1_nor2 project1_nor2_0 0 -1 105 1 0 0
+node "m1_64_n45#" 0 27.6216 64 -45 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 24 20 0 0 0 0 0 0 0 0 0 0
+node "m1_26_n44#" 4 1713.48 26 -44 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 242 132 590 298 0 0 0 0 0 0 0 0
+node "m1_14_n5#" 5 874.656 14 -5 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 533 346 148 78 0 0 0 0 0 0 0 0
+node "m1_n22_10#" 2 256.354 -22 10 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 304 160 0 0 0 0 0 0 0 0 0 0
+node "m1_n22_18#" 2 631.612 -22 18 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 160 92 212 110 0 0 0 0 0 0 0 0
+node "a_170_n32#" 124 687.662 170 -32 pdc 0 0 400 170 0 0 0 0 0 0 0 0 0 0 484 254 228 118 0 0 0 0 0 0 0 0
+node "a_157_n28#" 512 624.129 157 -28 pc 0 0 0 0 0 0 0 0 0 0 272 272 0 0 528 316 0 0 0 0 0 0 0 0 0 0
+node "a_170_n25#" 102 -3.73035e-14 170 -25 pdif 0 0 480 172 0 0 0 0 0 0 0 0 0 0 320 168 0 0 0 0 0 0 0 0 0 0
+node "a_266_n32#" 76 2067.03 266 -32 ndc 200 100 0 0 0 0 0 0 0 0 0 0 0 0 492 266 664 336 0 0 0 0 0 0 0 0
+node "a_157_n20#" 510 471.065 157 -20 pc 0 0 0 0 0 0 0 0 0 0 272 272 0 0 367 214 0 0 0 0 0 0 0 0 0 0
+node "a_170_n17#" 147 342.052 170 -17 pdif 120 52 400 170 0 0 0 0 0 0 0 0 0 0 834 434 0 0 0 0 0 0 0 0 0 0
+node "w_164_n38#" 2671 2956.95 164 -38 nw 0 0 0 0 2944 248 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "a_170_n17#" "a_170_n25#" 824.76
+cap "w_164_n38#" "a_157_n28#" 78.04
+cap "w_164_n38#" "a_170_n17#" 103.774
+cap "m1_26_n44#" "a_157_n20#" 23.5646
+cap "a_157_n28#" "a_157_n20#" 231.513
+cap "w_164_n38#" "a_157_n20#" 78.04
+cap "m1_26_n44#" "a_266_n32#" 5.89114
+cap "a_170_n17#" "a_157_n20#" 63.459
+cap "m1_14_n5#" "a_170_n32#" 32.9904
+cap "m1_26_n44#" "m1_64_n45#" 74.1564
+cap "a_170_n17#" "a_266_n32#" 660.018
+cap "a_170_n32#" "a_170_n25#" 824.76
+cap "m1_26_n44#" "m1_14_n5#" 192.105
+cap "a_157_n20#" "a_266_n32#" 134.921
+cap "m1_n22_18#" "m1_n22_10#" 539.053
+cap "a_170_n32#" "a_157_n28#" 85.4352
+cap "w_164_n38#" "a_170_n32#" 113.359
+cap "w_164_n38#" "a_170_n25#" 8.016
+fet nfet 266 -27 267 -26 40 44 "Gnd!" "a_157_n28#" 4 0 "a_266_n32#" 20 0 "a_170_n17#" 20 0
+fet pfet 170 -27 171 -26 160 164 "w_164_n38#" "a_157_n28#" 4 0 "a_170_n32#" 80 0 "a_170_n25#" 80 0
+fet nfet 266 -19 267 -18 40 44 "Gnd!" "a_157_n20#" 4 0 "a_170_n17#" 20 0 "a_266_n32#" 20 0
+fet pfet 170 -19 171 -18 160 164 "w_164_n38#" "a_157_n20#" 4 0 "a_170_n25#" 80 0 "a_170_n17#" 80 0
+subcap "m1_26_n44#" -1232.41
+subcap "m1_14_n5#" -621.55
+cap "project1_nand2_0/a_13_6#" "project1_nor2_0/w_0_0#" 14.7042
+cap "project1_inverter_0/a_45_n20#" "project1_inverter_0/a_44_n43#" 107.501
+cap "project1_nand2_0/a_13_6#" "project1_inverter_0/a_45_n20#" 23.5646
+cap "project1_nand2_0/w_0_0#" "project1_inverter_0/a_44_n43#" 236.629
+cap "project1_nand2_0/a_18_56#" "project1_nor2_0/a_10_95#" 5.68434e-14
+cap "project1_nand2_0/a_18_56#" "project1_nand2_0/a_10_56#" 9.9476e-14
+cap "project1_nand2_0/a_13_6#" "project1_nand2_0/a_18_56#" 63.459
+cap "project1_nand2_0/a_13_6#" "project1_nand2_0/a_21_n50#" 27.492
+cap "project1_inverter_0/a_44_n9#" "project1_nand2_0/a_13_n50#" 6.873
+cap "project1_inverter_0/a_44_n9#" "project1_inverter_0/w_38_n15#" 21.5118
+cap "project1_inverter_0/a_44_n9#" "project1_nand2_0/a_21_n50#" 64.2991
+cap "project1_nand2_0/a_21_n50#" "project1_nor2_0/a_13_n30#" -3.55271e-15
+cap "a_157_n28#" "project1_inverter_0/a_44_n9#" 27.492
+cap "project1_inverter_0/a_44_n9#" "project1_nand2_0/a_6_n50#" 23.5646
+cap "project1_nor2_0/a_6_n30#" "project1_nor2_0/a_13_n30#" 384.888
+merge "project1_nor2_0/a_6_n30#" "a_266_n32#" -347.49 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -50 47 0 0 0 0 0 0 0 0 0
+merge "a_266_n32#" "project1_nand2_0/a_21_n50#"
+merge "project1_nand2_0/a_21_n50#" "project1_inverter_0/a_44_n43#"
+merge "project1_inverter_0/a_44_n43#" "m1_26_n44#"
+merge "project1_nor2_0/a_10_95#" "project1_nand2_0/a_10_56#" 6.7128 0 0 0 0 0 0 0 0 0 0 0 0 0 0 72 -16 0 0 0 0 0 0 0 0 0 0
+merge "project1_nand2_0/a_10_56#" "m1_n22_10#"
+merge "project1_nor2_0/a_18_95#" "project1_nand2_0/a_18_56#" -22.5672 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -8 -20 0 0 0 0 0 0 0 0 0 0
+merge "project1_nand2_0/a_18_56#" "m1_n22_18#"
+merge "project1_nor2_0/a_13_n30#" "a_157_n20#" -14.8671 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9 -12 0 0 0 0 0 0 0 0 0 0
+merge "project1_inverter_0/a_44_n9#" "project1_nor2_0/a_6_6#" -144.553 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -28 -30 0 0 0 0 0 0 0 0 0 0
+merge "project1_nor2_0/a_6_6#" "project1_nand2_0/a_13_6#"
+merge "project1_nand2_0/a_13_6#" "m1_14_n5#"
+merge "m1_14_n5#" "a_170_n32#"
+merge "project1_nand2_0/a_6_n50#" "project1_inverter_0/a_45_n20#" -16.032 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 0 0 0 0 0 0 0 0 0 0
+merge "project1_inverter_0/a_45_n20#" "m1_64_n45#"
+merge "project1_inverter_0/a_51_n43#" "a_157_n28#" -404.951 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -435 -267 0 0 0 0 0 0 0 0 0 0

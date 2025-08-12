@@ -1,0 +1,27 @@
+* SPICE3 file created from project_nor2.ext - technology: scmos
+
+.option scale=0.09u
+
+M1000 nor2out nor2b a_13_6# w_0_0# cmosp w=80 l=2
++  ad=400 pd=170 as=480 ps=172
+M1001 a_13_6# nor2a vdd w_0_0# cmosp w=80 l=2
++  ad=0 pd=0 as=400 ps=170
+M1002 gnd nor2b nor2out Gnd cmosn w=20 l=2
++  ad=200 pd=100 as=120 ps=52
+M1003 nor2out nor2a gnd Gnd cmosn w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 nor2out nor2b 0.06fF
+C1 w_0_0# a_13_6# 0.01fF
+C2 w_0_0# nor2a 0.08fF
+C3 nor2out a_13_6# 0.82fF
+C4 w_0_0# vdd 0.10fF
+C5 nor2b nor2a 0.23fF
+C6 nor2out gnd 0.48fF
+C7 w_0_0# nor2b 0.08fF
+C8 w_0_0# nor2out 0.10fF
+C9 vdd a_13_6# 0.82fF
+C10 gnd Gnd 0.14fF
+C11 nor2out Gnd 0.07fF
+C12 nor2b Gnd 0.10fF
+C13 nor2a Gnd 0.10fF
+C14 w_0_0# Gnd 2.96fF

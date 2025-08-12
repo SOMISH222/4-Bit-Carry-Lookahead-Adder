@@ -1,0 +1,68 @@
+timestamp 1732042527
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+node "a_8_n10#" 91 8.016 8 -10 ndif 480 172 0 0 0 0 0 0 0 0 0 0 0 0 320 168 0 0 0 0 0 0 0 0 0 0
+node "a_0_n10#" 91 8.016 0 -10 ndif 480 172 0 0 0 0 0 0 0 0 0 0 0 0 320 168 0 0 0 0 0 0 0 0 0 0
+node "a_n8_n10#" 91 8.016 -8 -10 ndif 480 172 0 0 0 0 0 0 0 0 0 0 0 0 320 168 0 0 0 0 0 0 0 0 0 0
+node "gnd" 153 528.789 -45 44 ndif 500 220 0 0 0 0 0 0 0 0 0 0 0 0 913 466 0 0 0 0 0 0 0 0 0 0
+node "vdd" 200 501.898 -45 78 pdif 0 0 680 274 0 0 0 0 0 0 0 0 0 0 1254 720 0 0 0 0 0 0 0 0 0 0
+node "and3out" 88 69.7944 -52 44 ndc 100 50 200 90 0 0 0 0 0 0 0 0 0 0 320 168 0 0 0 0 0 0 0 0 0 0
+node "nand4out" 623 363.393 -47 41 p 400 170 640 272 0 0 0 0 0 0 176 172 0 0 1135 608 0 0 0 0 0 0 0 0 0 0
+node "and4d" 597 195.556 13 138 pc 0 0 0 0 0 0 0 0 0 0 318 318 0 0 36 26 0 0 0 0 0 0 0 0 0 0
+node "and4c" 597 195.556 5 138 pc 0 0 0 0 0 0 0 0 0 0 318 318 0 0 36 26 0 0 0 0 0 0 0 0 0 0
+node "and4b" 597 195.556 -3 138 pc 0 0 0 0 0 0 0 0 0 0 318 318 0 0 36 26 0 0 0 0 0 0 0 0 0 0
+node "and4a" 597 195.556 -11 138 pc 0 0 0 0 0 0 0 0 0 0 318 318 0 0 36 26 0 0 0 0 0 0 0 0 0 0
+node "w_n21_80#" 1006 2506.98 -21 80 nw 0 0 0 0 2496 200 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_n58_72#" 2013 1253.49 -58 72 nw 0 0 0 0 1248 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "and4a" "nand4out" 96.4494
+cap "w_n58_72#" "nand4out" 64.77
+cap "and4a" "and4b" 232.535
+cap "w_n21_80#" "and4c" 78.04
+cap "nand4out" "a_n8_n10#" 824.76
+cap "and3out" "gnd" 206.19
+cap "w_n21_80#" "and4a" 78.04
+cap "and4d" "vdd" 96.4494
+cap "nand4out" "vdd" 2394.75
+cap "and4b" "vdd" 96.4494
+cap "and4d" "nand4out" 96.4494
+cap "a_0_n10#" "a_8_n10#" 824.76
+cap "w_n21_80#" "vdd" 153.577
+cap "and4b" "nand4out" 96.4494
+cap "a_0_n10#" "gnd" 41.238
+cap "gnd" "a_n8_n10#" 41.238
+cap "w_n58_72#" "and3out" 63.6936
+cap "w_n21_80#" "and4d" 78.04
+cap "w_n21_80#" "nand4out" 184.723
+cap "w_n21_80#" "and4b" 78.04
+cap "nand4out" "gnd" 96.222
+cap "and3out" "vdd" 453.618
+cap "and4c" "vdd" 96.4494
+cap "and4c" "and4d" 232.535
+cap "nand4out" "and3out" 54.984
+cap "and4a" "vdd" 32.9904
+cap "and4c" "nand4out" 96.4494
+cap "a_8_n10#" "gnd" 865.998
+cap "a_0_n10#" "a_n8_n10#" 824.76
+cap "w_n58_72#" "vdd" 92.3616
+cap "and4b" "and4c" 232.535
+fet nfet 14 -10 15 -9 160 164 "Gnd!" "and4d" 4 0 "a_8_n10#" 80 0 "gnd" 80 0
+fet nfet 6 -10 7 -9 160 164 "Gnd!" "and4c" 4 0 "a_0_n10#" 80 0 "a_8_n10#" 80 0
+fet nfet -2 -10 -1 -9 160 164 "Gnd!" "and4b" 4 0 "a_n8_n10#" 80 0 "a_0_n10#" 80 0
+fet nfet -10 -10 -9 -9 160 164 "Gnd!" "and4a" 4 0 "nand4out" 80 0 "a_n8_n10#" 80 0
+fet nfet -47 44 -46 45 40 44 "Gnd!" "nand4out" 4 0 "and3out" 20 0 "gnd" 20 0
+fet pfet 14 86 15 87 80 84 "w_n21_80#" "and4d" 4 0 "vdd" 40 0 "nand4out" 40 0
+fet pfet 6 86 7 87 80 84 "w_n21_80#" "and4c" 4 0 "nand4out" 40 0 "vdd" 40 0
+fet pfet -2 86 -1 87 80 84 "w_n21_80#" "and4b" 4 0 "vdd" 40 0 "nand4out" 40 0
+fet pfet -10 86 -9 87 80 84 "w_n21_80#" "and4a" 4 0 "nand4out" 40 0 "vdd" 40 0
+fet pfet -47 78 -46 79 80 84 "w_n58_72#" "nand4out" 4 0 "and3out" 40 0 "vdd" 40 0
+subcap "vdd" -497.89
+subcap "nand4out" -34.8972
+subcap "w_n21_80#" -2422.61
+subcap "w_n58_72#" -1012.44
+subcap "and4d" -88.01
+subcap "and4c" -88.01
+subcap "and4b" -88.01
+subcap "and4a" -88.01

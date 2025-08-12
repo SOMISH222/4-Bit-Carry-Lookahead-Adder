@@ -1,0 +1,48 @@
+* SPICE3 file created from project_nor4.ext - technology: scmos
+
+.option scale=0.09u
+
+M1000 a_21_6# nor4b a_13_6# w_0_0# cmosp w=160 l=2
++  ad=960 pd=332 as=960 ps=332
+M1001 nor4out nor4c gnd Gnd cmosn w=20 l=2
++  ad=240 pd=104 as=320 ps=152
+M1002 a_29_6# nor4c a_21_6# w_0_0# cmosp w=160 l=2
++  ad=960 pd=332 as=0 ps=0
+M1003 a_13_6# nor4a vdd w_0_0# cmosp w=160 l=2
++  ad=0 pd=0 as=800 ps=330
+M1004 gnd nor4d nor4out Gnd cmosn w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1005 nor4out nor4d a_29_6# w_0_0# cmosp w=160 l=2
++  ad=800 pd=330 as=0 ps=0
+M1006 gnd nor4b nor4out Gnd cmosn w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1007 nor4out nor4a gnd Gnd cmosn w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 w_0_0# a_29_6# 0.01fF
+C1 w_0_0# a_13_6# 0.01fF
+C2 w_0_0# vdd 0.18fF
+C3 nor4c nor4d 0.21fF
+C4 w_0_0# nor4a 0.08fF
+C5 nor4b nor4a 0.21fF
+C6 nor4out nor4c 0.06fF
+C7 nor4out nor4d 0.06fF
+C8 w_0_0# nor4c 0.08fF
+C9 vdd a_13_6# 1.65fF
+C10 nor4b nor4c 0.21fF
+C11 w_0_0# nor4d 0.08fF
+C12 w_0_0# nor4out 0.18fF
+C13 nor4out nor4b 0.06fF
+C14 w_0_0# a_21_6# 0.01fF
+C15 nor4out gnd 0.97fF
+C16 w_0_0# nor4b 0.08fF
+C17 a_29_6# nor4out 1.65fF
+C18 a_29_6# a_21_6# 1.65fF
+C19 a_13_6# a_21_6# 1.65fF
+C20 gnd Gnd 0.20fF
+C21 nor4out Gnd 0.12fF
+C22 vdd Gnd 0.01fF
+C23 nor4d Gnd 0.10fF
+C24 nor4c Gnd 0.10fF
+C25 nor4b Gnd 0.10fF
+C26 nor4a Gnd 0.10fF
+C27 w_0_0# Gnd 8.29fF

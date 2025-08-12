@@ -1,0 +1,30 @@
+* SPICE3 file created from project_nand2.ext - technology: scmos
+
+.option scale=0.09u
+
+M1000 nand2out nand2b vdd w_0_0# cmosp w=40 l=2
++  ad=400 pd=180 as=240 ps=92
+M1001 gnd nand2b a_13_n50# Gnd cmosn w=40 l=2
++  ad=200 pd=90 as=240 ps=92
+M1002 vdd nand2a nand2out w_0_0# cmosp w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1003 a_13_n50# nand2a nand2out Gnd cmosn w=40 l=2
++  ad=0 pd=0 as=200 ps=90
+C0 vdd w_0_0# 0.02fF
+C1 nand2out nand2a 0.12fF
+C2 nand2a nand2b 0.19fF
+C3 nand2out w_0_0# 0.15fF
+C4 a_13_n50# gnd 0.41fF
+C5 vdd a_13_n50# 0.03fF
+C6 nand2out vdd 0.97fF
+C7 w_0_0# nand2b 0.08fF
+C8 nand2out a_13_n50# 0.41fF
+C9 w_0_0# nand2a 0.08fF
+C10 nand2out nand2b 0.12fF
+C11 gnd Gnd 0.08fF
+C12 a_13_n50# Gnd 0.01fF
+C13 vdd Gnd 0.02fF
+C14 nand2out Gnd 0.09fF
+C15 nand2b Gnd 0.17fF
+C16 nand2a Gnd 0.17fF
+C17 w_0_0# Gnd 1.67fF

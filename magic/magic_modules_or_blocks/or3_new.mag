@@ -1,0 +1,106 @@
+magic
+tech scmos
+timestamp 1732045113
+<< nwell >>
+rect -35 128 5 260
+rect 12 127 36 179
+<< ntransistor >>
+rect -24 98 -22 118
+rect -16 98 -14 118
+rect -8 98 -6 118
+rect 23 99 25 119
+<< ptransistor >>
+rect -24 134 -22 254
+rect -16 134 -14 254
+rect -8 134 -6 254
+rect 23 133 25 173
+<< ndiffusion >>
+rect -25 98 -24 118
+rect -22 98 -21 118
+rect -17 98 -16 118
+rect -14 98 -13 118
+rect -9 98 -8 118
+rect -6 98 -5 118
+rect 22 99 23 119
+rect 25 99 26 119
+<< pdiffusion >>
+rect -25 134 -24 254
+rect -22 134 -21 254
+rect -17 134 -16 254
+rect -14 134 -13 254
+rect -9 134 -8 254
+rect -6 134 -5 254
+rect 22 133 23 173
+rect 25 133 26 173
+<< ndcontact >>
+rect -29 98 -25 118
+rect -21 98 -17 118
+rect -13 98 -9 118
+rect -5 98 -1 118
+rect 18 99 22 119
+rect 26 99 30 119
+<< pdcontact >>
+rect -29 134 -25 254
+rect -21 134 -17 254
+rect -13 134 -9 254
+rect -5 134 -1 254
+rect 18 133 22 173
+rect 26 133 30 173
+<< polysilicon >>
+rect -24 254 -22 266
+rect -16 254 -14 266
+rect -8 254 -6 266
+rect 23 173 25 176
+rect -24 118 -22 134
+rect -16 118 -14 134
+rect -8 118 -6 134
+rect 23 119 25 133
+rect -24 95 -22 98
+rect -16 95 -14 98
+rect -8 95 -6 98
+rect 23 96 25 99
+<< polycontact >>
+rect -25 266 -21 270
+rect -17 266 -13 270
+rect -9 266 -5 270
+rect 19 122 23 126
+<< metal1 >>
+rect -25 270 -21 273
+rect -17 270 -13 273
+rect -9 270 -5 273
+rect -29 254 -25 257
+rect 12 181 16 256
+rect 12 177 36 181
+rect -5 125 -1 134
+rect 18 173 22 177
+rect 8 126 11 127
+rect 8 125 19 126
+rect -21 123 19 125
+rect -21 122 11 123
+rect 16 122 19 123
+rect 26 125 30 133
+rect -21 118 -17 122
+rect -5 118 -1 122
+rect 26 121 36 125
+rect 26 119 30 121
+rect -29 93 -25 98
+rect -13 93 -9 98
+rect 18 95 22 99
+rect 18 93 23 95
+rect -29 92 23 93
+rect -29 90 22 92
+<< m2contact >>
+rect -30 257 -24 263
+rect 11 256 17 262
+<< metal2 >>
+rect -24 258 11 262
+rect 17 258 18 262
+<< labels >>
+rlabel metal1 -1 122 4 125 7 nor3out
+rlabel m2contact -29 260 -25 262 1 vdd
+rlabel metal1 -21 90 -17 93 1 gnd
+rlabel metal1 32 121 36 125 7 or3out
+rlabel metal1 -25 271 -21 273 5 or3a
+rlabel metal1 -17 271 -13 273 5 or3b
+rlabel metal1 -9 271 -5 273 5 or3c
+<< end >>

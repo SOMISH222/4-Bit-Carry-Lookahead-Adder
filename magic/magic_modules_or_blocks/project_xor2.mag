@@ -1,0 +1,111 @@
+magic
+tech scmos
+timestamp 1731874301
+<< nwell >>
+rect 164 -38 256 -6
+<< ntransistor >>
+rect 266 -19 286 -17
+rect 266 -27 286 -25
+<< ptransistor >>
+rect 170 -19 250 -17
+rect 170 -27 250 -25
+<< ndiffusion >>
+rect 266 -17 286 -16
+rect 266 -20 286 -19
+rect 266 -25 286 -24
+rect 266 -28 286 -27
+<< pdiffusion >>
+rect 170 -17 250 -16
+rect 170 -20 250 -19
+rect 170 -25 250 -24
+rect 170 -28 250 -27
+<< ndcontact >>
+rect 266 -16 286 -12
+rect 266 -24 286 -20
+rect 266 -32 286 -28
+<< pdcontact >>
+rect 170 -16 250 -12
+rect 170 -24 250 -20
+rect 170 -32 250 -28
+<< polysilicon >>
+rect 161 -19 170 -17
+rect 250 -19 266 -17
+rect 286 -19 289 -17
+rect 161 -27 170 -25
+rect 250 -27 266 -25
+rect 286 -27 289 -25
+<< polycontact >>
+rect 157 -20 161 -16
+rect 157 -28 161 -24
+<< metal1 >>
+rect 107 29 156 32
+rect -22 18 -10 22
+rect -4 18 0 22
+rect -22 10 0 14
+rect -17 -27 -13 10
+rect 14 -2 17 7
+rect 14 -5 118 -2
+rect -4 -23 2 -19
+rect 63 -27 66 -5
+rect 139 -14 143 6
+rect 120 -19 138 -15
+rect 152 -16 156 29
+rect 258 -6 262 -2
+rect 258 -12 261 -6
+rect 250 -16 261 -12
+rect 286 -16 294 -12
+rect 151 -20 157 -16
+rect 258 -20 261 -16
+rect 291 -20 294 -16
+rect 297 -20 301 13
+rect 258 -24 266 -20
+rect 291 -24 301 -20
+rect -17 -31 0 -27
+rect 151 -28 157 -24
+rect 291 -28 294 -24
+rect 28 -47 32 -44
+rect 64 -45 68 -39
+rect 119 -45 123 -31
+rect 63 -75 67 -69
+rect 151 -75 155 -28
+rect 164 -32 170 -28
+rect 286 -32 294 -28
+rect 164 -49 168 -32
+rect 63 -78 155 -75
+<< m2contact >>
+rect -10 17 -4 23
+rect 142 13 147 19
+rect -10 -24 -4 -18
+rect 118 -7 125 -1
+rect 138 -20 144 -14
+rect 295 13 302 19
+rect 118 -31 124 -26
+rect 26 -44 33 -38
+rect 118 -56 124 -50
+rect 163 -55 169 -49
+<< metal2 >>
+rect -9 -18 -5 17
+rect 147 14 295 18
+rect 119 -26 123 -7
+rect 139 -38 143 -20
+rect 33 -42 143 -38
+rect 124 -54 163 -50
+use project1_nor2  project1_nor2_0 ~/Tutorial_2_MAGIC_AUG2024/Tutorial_2_MAGIC_AUG2024
+timestamp 1731865217
+transform 0 -1 105 1 0 0
+box 0 -41 32 105
+use project1_nand2  project1_nand2_0 ~/Tutorial_2_MAGIC_AUG2024/Tutorial_2_MAGIC_AUG2024
+timestamp 1731866564
+transform 0 -1 62 1 0 -41
+box 0 -59 32 62
+use project1_inverter  project1_inverter_0 ~/Tutorial_2_MAGIC_AUG2024/Tutorial_2_MAGIC_AUG2024
+timestamp 1731863481
+transform 0 1 84 -1 0 -7
+box 38 -56 62 39
+<< labels >>
+rlabel metal1 -22 18 -17 22 3 xor2a
+rlabel metal1 -22 10 -17 14 3 xor2b
+rlabel metal1 14 -5 18 -2 1 vdd
+rlabel metal1 139 -6 143 -2 1 gnd
+rlabel metal1 258 -6 262 -2 1 xor2out
+<< end >>

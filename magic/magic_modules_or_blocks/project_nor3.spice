@@ -1,0 +1,38 @@
+* SPICE3 file created from project_nor31.ext - technology: scmos
+
+.option scale=0.09u
+
+M1000 a_21_6# nor3b a_13_6# w_0_0# cmosp w=120 l=2
++  ad=720 pd=252 as=720 ps=252
+M1001 nor3out nor3c gnd Gnd cmosn w=20 l=2
++  ad=220 pd=102 as=220 ps=102
+M1002 nor3out nor3c a_21_6# w_0_0# cmosp w=120 l=2
++  ad=600 pd=250 as=0 ps=0
+M1003 a_13_6# nor3a vdd w_0_0# cmosp w=120 l=2
++  ad=0 pd=0 as=600 ps=250
+M1004 gnd nor3b nor3out Gnd cmosn w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1005 nor3out nor3a gnd Gnd cmosn w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 a_21_6# w_0_0# 0.01fF
+C1 nor3out a_21_6# 1.24fF
+C2 a_21_6# a_13_6# 1.24fF
+C3 w_0_0# vdd 0.14fF
+C4 a_13_6# vdd 1.24fF
+C5 nor3out w_0_0# 0.14fF
+C6 w_0_0# a_13_6# 0.01fF
+C7 w_0_0# nor3c 0.08fF
+C8 nor3out nor3c 0.06fF
+C9 w_0_0# nor3a 0.08fF
+C10 w_0_0# nor3b 0.08fF
+C11 nor3out nor3b 0.06fF
+C12 nor3c nor3b 0.21fF
+C13 gnd nor3out 0.69fF
+C14 nor3a nor3b 0.21fF
+C15 gnd Gnd 0.12fF
+C16 nor3out Gnd 0.12fF
+C17 vdd Gnd 0.01fF
+C18 nor3c Gnd 0.11fF
+C19 nor3b Gnd 0.11fF
+C20 nor3a Gnd 0.11fF
+C21 w_0_0# Gnd 5.30fF

@@ -1,0 +1,40 @@
+* SPICE3 file created from project_nand3.ext - technology: scmos
+
+.option scale=0.09u
+
+M1000 vdd nand3c nand3out w_59_41# comsp w=40 l=2
++  ad=440 pd=182 as=440 ps=182
+M1001 vdd nand3a nand3out w_59_41# comsp w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1002 nand3out nand3b vdd w_59_41# cmosp w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1003 a_80_n29# nand3b a_72_n29# Gnd cmosn w=60 l=2
++  ad=360 pd=132 as=360 ps=132
+M1004 a_72_n29# nand3a nand3out Gnd cmosn w=60 l=2
++  ad=0 pd=0 as=300 ps=130
+M1005 gnd nand3c a_80_n29# Gnd cmosn w=60 l=2
++  ad=300 pd=130 as=0 ps=0
+C0 nand3a nand3b 0.24fF
+C1 nand3out vdd 1.32fF
+C2 nand3b nand3out 0.06fF
+C3 a_80_n29# gnd 0.62fF
+C4 w_59_41# vdd 0.10fF
+C5 w_59_41# nand3b 0.08fF
+C6 nand3a nand3out 0.06fF
+C7 nand3c vdd 0.06fF
+C8 nand3b nand3c 0.24fF
+C9 w_59_41# nand3a 0.08fF
+C10 w_59_41# nand3out 0.10fF
+C11 nand3out a_72_n29# 0.62fF
+C12 nand3b vdd 0.06fF
+C13 a_80_n29# a_72_n29# 0.62fF
+C14 w_59_41# nand3c 0.08fF
+C15 gnd Gnd 0.10fF
+C16 a_80_n29# Gnd 0.01fF
+C17 a_72_n29# Gnd 0.01fF
+C18 vdd Gnd 0.02fF
+C19 nand3out Gnd 0.10fF
+C20 nand3c Gnd 0.13fF
+C21 nand3b Gnd 0.13fF
+C22 nand3a Gnd 0.13fF
+C23 w_59_41# Gnd 2.09fF
